@@ -37,7 +37,7 @@ export interface ProviderEntry {
 
 export type ProviderRegistry = Map<ProviderId, ProviderEntry>;
 
-export const DEFAULT_ANTHROPIC_MODEL = "claude-sonnet-5-5";
+export const DEFAULT_ANTHROPIC_MODEL = "claude-opus-5-5";
 export const DEFAULT_ANTHROPIC_TERMS_MODEL = "claude-haiku-5-5";
 export const DEFAULT_OPENAI_TERMS_MODEL = "gpt-5-nano";
 export const DEFAULT_GEMINI_TERMS_MODEL = "gemini-2.5-flash-lite";

@@ -14,7 +14,7 @@ interface Fallback {
 export const HOSTED_FALLBACKS: Record<KeyedProvider, Fallback> = {
   anthropic: {
     label: "Anthropic Claude",
-    defaultModel: "claude-sonnet-5-5",
+    defaultModel: "claude-opus-5-5",
     models: ["claude-sonnet-5-5", "claude-opus-5-5", "claude-haiku-5-5"],
     termsModel: "claude-haiku-5-5",
   },

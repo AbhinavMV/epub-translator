@@ -81,14 +81,14 @@ describe("buildProviderRegistry", () => {
     expect(some.get("openai")?.configured).toBe(false);
   });
 
-  it("defaults anthropic to claude-sonnet-5-5 and honours model overrides", () => {
+  it("defaults anthropic to claude-opus-5-5 and honours model overrides", () => {
     const reg = buildProviderRegistry({
       ANTHROPIC_API_KEY: "k",
       OPENAI_API_KEY: "k",
       OPENAI_MODEL: "gpt-x",
       GEMINI_API_KEY: "k",
     });
-    expect(reg.get("anthropic")?.defaultModel).toBe("claude-sonnet-5-5");
+    expect(reg.get("anthropic")?.defaultModel).toBe("claude-opus-5-5");
     expect(reg.get("openai")?.defaultModel).toBe("gpt-x");
     expect(reg.get("gemini")?.defaultModel).toBe("");
   });

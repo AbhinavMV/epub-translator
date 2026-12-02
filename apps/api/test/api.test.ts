@@ -636,7 +636,7 @@ describe("providers api", () => {
     const providers = ProviderInfoSchema.array().parse(JSON.parse(text));
     expect(providers.find((p) => p.id === "anthropic")).toMatchObject({
       configured: true,
-      defaultModel: "claude-sonnet-5-5",
+      defaultModel: "claude-opus-5-5",
     });
     expect(providers.find((p) => p.id === "openai")).toMatchObject({
       configured: false,

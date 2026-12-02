@@ -134,7 +134,7 @@ const PROVIDERS: ProviderInfo[] = [
     label: "Anthropic",
     configured: true,
     models: ["claude-sonnet-5-5", "claude-opus-5-5", "claude-haiku-5-5"],
-    defaultModel: "claude-sonnet-5-5",
+    defaultModel: "claude-opus-5-5",
     termsModel: "claude-haiku-5-5",
     supportsBatch: true,
   },
